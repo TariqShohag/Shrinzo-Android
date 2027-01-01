@@ -6,6 +6,9 @@ Compress a folder of photos on your phone. Pick a file size or quality, compare 
 
 Android 8.0 or newer · 116,772 bytes · No ads
 
+<img width="1280" height="720" alt="Shrinzo-Android" src="https://github.com/user-attachments/assets/91f8f51e-f92a-4fd8-945d-0fa41d0cfd2c" />
+
+
 ## Choose your edition
 
 | Edition | One-time price | Photos per run |
